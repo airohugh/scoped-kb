@@ -9,7 +9,7 @@ permissions:
 
 jobs:
   test:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04  # 3.9 不在 ubuntu-26.04 的 setup-python 版本表里
     strategy:
       fail-fast: false
       matrix:
